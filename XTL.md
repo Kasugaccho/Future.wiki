@@ -1,7 +1,10 @@
 # XTL Project
 
 C++のテンプレートライブラリ開発を行うプロジェクト。
+
 As Projectの傘下。
+
+X Template Library (XTL)
 
 # Dungeon Template Library (DTL)
 
